@@ -2,3 +2,7 @@
 .Rhistory
 .RData
 .Ruserdata
+cutadapt.exe
+data/
+/.quarto/
+**/*.quarto_ipynb
