@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Neo Narmada">
+<meta name="author" content="Shunsuke Utsumi">
+
+<title>NeoNarmada_MastersThesis_Draftv1</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="ThesisDraft_v1_files/libs/clipboard/clipboard.min.js"></script>
+<script src="ThesisDraft_v1_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="ThesisDraft_v1_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="ThesisDraft_v1_files/libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="ThesisDraft_v1_files/libs/quarto-html/popper.min.js"></script>
+<script src="ThesisDraft_v1_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="ThesisDraft_v1_files/libs/quarto-html/anchor.min.js"></script>
+<link href="ThesisDraft_v1_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="ThesisDraft_v1_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="ThesisDraft_v1_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="ThesisDraft_v1_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="ThesisDraft_v1_files/libs/bootstrap/bootstrap-943e08653f4bd8ac7ab9292bfc489267.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="ThesisDraft_v1_files/libs/pagedtable-1.1/css/pagedtable.css" rel="stylesheet">
+
+<script src="ThesisDraft_v1_files/libs/pagedtable-1.1/js/pagedtable.js"></script>
+
+
+
+</head>
+
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#main-text" id="toc-main-text" class="nav-link active" data-scroll-target="#main-text">Main Text</a>
+  <ul class="collapse">
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods">Methods</a>
+  <ul class="collapse">
+  <li><a href="#study-sites-and-landscape-analysis" id="toc-study-sites-and-landscape-analysis" class="nav-link" data-scroll-target="#study-sites-and-landscape-analysis">Study Sites and Landscape analysis</a></li>
+  <li><a href="#insect-community" id="toc-insect-community" class="nav-link" data-scroll-target="#insect-community">Insect Community</a></li>
+  <li><a href="#airborne-microbial-edna-survey" id="toc-airborne-microbial-edna-survey" class="nav-link" data-scroll-target="#airborne-microbial-edna-survey">Airborne Microbial eDNA Survey</a></li>
+  <li><a href="#yield-and-herbivory-rate-counting" id="toc-yield-and-herbivory-rate-counting" class="nav-link" data-scroll-target="#yield-and-herbivory-rate-counting">Yield and Herbivory Rate Counting</a></li>
+  <li><a href="#dna-extraction" id="toc-dna-extraction" class="nav-link" data-scroll-target="#dna-extraction">DNA Extraction</a></li>
+  <li><a href="#library-preparation-and-sequencing" id="toc-library-preparation-and-sequencing" class="nav-link" data-scroll-target="#library-preparation-and-sequencing">Library Preparation and Sequencing</a></li>
+  <li><a href="#sequence-data-processing-and-statistical-analysis" id="toc-sequence-data-processing-and-statistical-analysis" class="nav-link" data-scroll-target="#sequence-data-processing-and-statistical-analysis">Sequence Data Processing and Statistical Analysis</a></li>
+  </ul></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a>
+  <ul class="collapse">
+  <li><a href="#landscape-range" id="toc-landscape-range" class="nav-link" data-scroll-target="#landscape-range">Landscape Range</a></li>
+  <li><a href="#sequencing-results" id="toc-sequencing-results" class="nav-link" data-scroll-target="#sequencing-results">Sequencing Results</a></li>
+  <li><a href="#detected-species" id="toc-detected-species" class="nav-link" data-scroll-target="#detected-species">Detected Species</a></li>
+  <li><a href="#factors-affecting-visitors" id="toc-factors-affecting-visitors" class="nav-link" data-scroll-target="#factors-affecting-visitors">Factors affecting visitors</a></li>
+  <li><a href="#yield-x-community" id="toc-yield-x-community" class="nav-link" data-scroll-target="#yield-x-community">yield x community</a></li>
+  </ul></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a>
+  <ul class="collapse">
+  <li><a href="#take-home-message" id="toc-take-home-message" class="nav-link" data-scroll-target="#take-home-message">Take-home Message</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">NeoNarmada_MastersThesis_Draftv1</h1>
+</div>
+
+
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Authors</div>
+  <div class="quarto-title-meta-heading">Affiliations</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author">Neo Narmada </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Graduate School of Environmental Sciences, Hokkaido University
+          </p>
+      </div>
+    <div class="quarto-title-meta-contents">
+    <p class="author">Shunsuke Utsumi </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Environmental Earth Science, Hokkaido University
+          </p>
+      </div>
+  </div>
+
+<div class="quarto-title-meta">
+
+      
+  
+    
+  </div>
+  
+<div>
+  <div class="abstract">
+    <div class="block-title">Abstract</div>
+    <p><strong>add abstract here</strong></p>
+  </div>
+</div>
+
+
+</header>
+
+
+<section id="main-text" class="level1">
+<h1>Main Text</h1>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<!-- ### Benefits to using Flow eDNA: -->
+<!-- - Non-invasive to insect community -->
+<!-- - Non-invasive to crops -->
+<!-- - can be used to detect visitors across time (not only present visitors) -->
+</section>
+<section id="methods" class="level2">
+<h2 class="anchored" data-anchor-id="methods">Methods</h2>
+<section id="study-sites-and-landscape-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="study-sites-and-landscape-analysis">Study Sites and Landscape analysis</h3>
+<p>The study was conducted in buckwheat fields in Horokanai, Japan (<strong>add latitude longitude here</strong>). Landscapes surrounding the study sites mainly comprised of deciduous mountainous forests, semi-natural landscape patches and agricultural fields (rice paddies, wheat, buckwheat). For buckwheat, the sowing season starts around (<strong>month</strong>), and harvested at around (<strong>month</strong>).</p>
+<p>We estimated the surrounding natural habitat area using land use subdivision mesh data at a resolution of 100m (MLIT of Japan, 2021) and satellite imaging from HLS Sentinel-2 Multi-spectral Instrument Vegetation Indices Daily Global 30 m V2.0 (Neigh, 2025). In the QGIS 4.4 software (Quantum GIS Development Team, 2021), we measured the area of forest surrounding the estimated coordinates of the survey site at different radii (50m, 100m, 150m, 200m, 500m, 1500m, and 2000). For landsat imaging, soil-adjusted vegetation index (SAVI) and enhanced vegetation index (EVI) values greater than or equal to 0.35, and NDVI values greater than or equal to 0.5 are considered to be forests.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="ThesisDraft_v1_files/figs/HorokanaiMap2025_v1.png" class="img-fluid figure-img" width="912"></p>
+<figcaption>Locations of buckwheat sites in 2025.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Note1: Add specific dates and timelines!</strong><br>
+<strong>Note2: Add landscape heterogeneity to the analysis (edge density)(?)</strong><br>
+<strong>Note3: maybe need to add pesticide details(?)</strong><br>
+<strong>Note4: Do I need to add justification for what values i considered the baseline for forest(?)</strong></p>
+</section>
+<section id="insect-community" class="level3">
+<h3 class="anchored" data-anchor-id="insect-community">Insect Community</h3>
+<section id="flow-edna" class="level4">
+<h4 class="anchored" data-anchor-id="flow-edna">Flow eDNA</h4>
+<p>Insect community surveys were conducted in Horokanai, Hokkaido, after buckwheat flowering, and before seed formation across six sites (SJ, SW, UN, SG, UB, TH; ) in July-August 2024. We selected three thrum and three pin individuals from each site (n=36) for insect sampling. All sampling equipment were sterilised with 1.0% sodium hypochlorite bleach solution. For each individual, we collected flower and leaf visitors separately. To collect flower visitor eDNA, we identified the inflorescences found on the buckwheat plant and sprayed a total of 250ml of RO water from a spray-bottle on the identified inflorescences across the individual, avoiding other parts of the plant. To collect leaf-visitor, we sprayed a total of 250ml of RO water across the leaves and stems of the buckwheat plant. Field-negative controls were created by spraying RO water into a sterilised cup directly, in the field. We collected the sprayed water in a sterilised cup. We used a syringe to filter 100ml of the collected water through a Sterivex filter cartridge, for two replications. We placed a plug at the outlet of the Sterivex filter, and added 2ml NAP buffer (Camacho-Sanchez et al., 2013) solution. The filter inlet was then closed, and cartridges were stored in a cool box before transferred to storage at -20°C. eDNA survey was conducted while wearing nitrile gloves, and was changed in between replications and individuals.</p>
+</section>
+<section id="traps" class="level4">
+<h4 class="anchored" data-anchor-id="traps">Traps</h4>
+<p>To sample site-wide insect visitors, we set up two flying interception traps at height of 1-2m located within 20m of the eDNA sampling points. The traps consisted of two crossed transparent acrylic panes above a collection chamber filled with water and a drop of detergent. Traps were set up in for two days (~48h) each site. The insects were then collected and then identified down to Order level.</p>
+</section>
+</section>
+<section id="airborne-microbial-edna-survey" class="level3">
+<h3 class="anchored" data-anchor-id="airborne-microbial-edna-survey">Airborne Microbial eDNA Survey</h3>
+<p>To sample site-wide airborne microbial community, we conducted airborne eDNA collection across eight sites in July-September 2025. At each site, we collected at three different sampling points, starting at 2m from the farm edge, and at succeeding points 5m apart. The Coriolis Micro air sampler (Bertin Instruments, Montigny le Bretonneux, France) was set up at a height where the air inlet was positioned 20-30cm above the plant height, or where there are no plants, with the tripod fully extended (air inlet at 167cm above the ground). Air was collected in 15mL of MilliQ at a flow rate of 300L/min for 30 minutes at each sampling point, with collection fluid was topped back up to 15ml every 10 minutes. We affixed a sterile gauze was to the air sampler inlet with a rubber band to prevent insect from contaminating the collection fluid. We filtered the collection fluid into a Millex filter (<strong>filter details here</strong>) with a syringe. We placed a plug at the outlet of the Millex filter, and added 2ml NAP buffer (Camacho-Sanchez et al., 2013) solution. The filter inlet was then closed, and filters cartridges were stored in a cool box before transferred to storage at -20°C.</p>
+</section>
+<section id="yield-and-herbivory-rate-counting" class="level3">
+<h3 class="anchored" data-anchor-id="yield-and-herbivory-rate-counting">Yield and Herbivory Rate Counting</h3>
+<p>We collected the same individuals from the flow eDNA survey from the farms just before harvest by cutting each plant at the base of the main stem. For every individual, we counted the number of mature seeds and undeveloped seeds, and measured the length and width of each infloresence. We then counted the number of withered flowers in a third of the inflorescences present in each individual. We used a linear model to estimate the total number of flowers per inflorescence, based on the width and length of inflorescences. Individual plant yield is calculated in two ways: fertilisation rate as the number of mature seeds and undeveloped seeds divided by the total number of flowers, and seed set the number of mature seeds divided by total number of flowers. We also calculated the leaf hearbivory rate for each individual as the number of leaves with herbivory damage divided by the total number of leaves.</p>
+</section>
+<section id="dna-extraction" class="level3">
+<h3 class="anchored" data-anchor-id="dna-extraction">DNA Extraction</h3>
+<p>For each extraction cycle, an extraction blank sample was created by adding 2ml MilliQ in the place of RNALater solution. For flow eDNA samples, the RNALater solution in each Sterivex filter cartridge was removed by vacuum (EZ-Vac Vacuum Manifold) and then washed with 1 ml of MilliQ water twice. DNA was extracted from Sterivex cartridges using the DNeasy® Blood &amp; Tissue Kit (QIAGEN, Hilden, Germany) referring to the method described by Minamoto et al.&nbsp;(2021). For airborne eDNA samples, the filters were extracted from the Millex cartridge by cutting the the cutting the cartridge open with a scalpel heated under a bunsen burner. Extracted filters were placed in a microtube with 400μL PBS buffer and five autoclaved steel balls. The filter was ground in the TissueLyser II (Qiagen) at 30Hz for 4 minutes. 220μL of ProK-AL mixture was added to each sample, and incubated at 56%deg;C for 30 minutes. The supernatant was then purified using the DNeasy® Blood &amp; Tissue Kit (QIAGEN, Hilden, Germany) referring to the method described by Minamoto et al.&nbsp;(2021).</p>
+</section>
+<section id="library-preparation-and-sequencing" class="level3">
+<h3 class="anchored" data-anchor-id="library-preparation-and-sequencing">Library Preparation and Sequencing</h3>
+<p><strong>Note: maybe I have to write the sequences of the primers.</strong><br>
+Four negative controls (PCR-negative controls) were used to monitor contamination during the experiments. For the first PCR, 6 μL KAPA HiFi HotStart ReadyMix (KAPA Biosystems, Wilmington, WA, USA), 1.4 μL primer (5 μM of each primer; Forward, mlCOIIntF; Reverse, HCO219837) with adaptor and six random bases, 1.2 μL MilliQ Water, and 2 μL of extracted template DNA. After an initial 2 min denaturation at 95°C, the samples were cycled in the following thermal profile: denaturation at 98°C for 20s, annealing at 52°C for 30s, and extension at 72°C for 30s, with a final extension at 72°C for 5 min (50 cycles). The first PCR product was then purified using AMPure XP beads (PCR product: AMPure XP beads = 1:1.8; Beckman Coulter, Brea, California, USA).</p>
+<p>2nd PCR was performed with 30 μl reaction volume containing 15 μl of 2 × PCR buffer for KOD Fx Neo, 1.7 μl of each primer, 6.0 μl of 2mM dNTPs, 0.6 μl of KOD Fx Neo Polymerase, and 5.0 μl of purified 1st PCR products. After an initial 2 min denaturation at 95°C, the samples were cycled in the following thermal profile: denaturation at 98°C for 10s, annealing at 60°C for 30s, and extension at 68°C for 30s, with a final extension at 68°C for 5 min (20 cycles).</p>
+<p>To prepare for the sequencing of PCR products, 100ng of each second PCR product was pooled together. The pooled library was size-selected using Gel Extraction at 400-600bp. The double-stranded DNA concentration of the library was quantified using a Qubit dsDNA HS assay kit and Qubit fluorometer (Thermo Fisher Scientific, Waltham, MA, USA), and confirmed with KAPA SYBR FAST qPCR kit. The double-stranded DNA concentration of the library was adjusted to 4 nM using Milli-Q water, and the DNA was applied to the MiSeq platform (Illumina, San Diego, CA, USA). Sequencing was performed using a MiSeq Reagent Kit v3 for 600 cycles PE (Illumina, San Diego, CA, USA).</p>
+</section>
+<section id="sequence-data-processing-and-statistical-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="sequence-data-processing-and-statistical-analysis">Sequence Data Processing and Statistical Analysis</h3>
+<p>All analyses were performed using the R software. We constructed models at each distance (50m, 100m, 150m, 200m, 500m, 1500m, and 2000) and selected the model which best explains the total insect abundance caught by traps. The model that had the lowest AICc value (1000m) was used in subsequent analyses.</p>
+<p>The raw Miseq data was first converted into the FASTQ file format using the bcl2fastq program provided by Illumina. FASTQ files are then analysed via the DADA2 pipeline (<a href="https://benjjneb.github.io/dada2/" class="uri">https://benjjneb.github.io/dada2/</a>). Sequencing results were processed, and imported into the phyloseq package. Sample data contribution to change insect visitors was measures with the vegan package. All the code for data analysis is available here: <a href="https://github.com/neonarmada/Buckwheat2024_eDNA" class="uri">https://github.com/neonarmada/Buckwheat2024_eDNA</a>.</p>
+<p><strong>Note1: also do the radius model selection for airborne microbes bcs they might be a different area</strong></p>
+</section>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<section id="landscape-range" class="level3">
+<h3 class="anchored" data-anchor-id="landscape-range">Landscape Range</h3>
+<p>Using SAVI over land use mesh because higher resolution and more recent data. Using SAVI over other indices because clearer contrast between forest and non-forest compared to NDVI (about the same as EVI)</p>
+<div class="cell">
+<div class="cell-output-display">
+<div data-pagedtable="false">
+  <script data-pagedtable-source="" type="application/json">
+{"columns":[{"label":["ranges"],"name":[1],"type":["chr"],"align":["left"]},{"label":["Intercept"],"name":[2],"type":["dbl"],"align":["right"]},{"label":["SAVI"],"name":[3],"type":["dbl"],"align":["right"]},{"label":["df"],"name":[4],"type":["int"],"align":["right"]},{"label":["logLik"],"name":[5],"type":["dbl"],"align":["right"]},{"label":["AICc"],"name":[6],"type":["dbl"],"align":["right"]},{"label":["delta"],"name":[7],"type":["dbl"],"align":["right"]},{"label":["weight"],"name":[8],"type":["dbl"],"align":["right"]}],"data":[{"1":"range_500","2":"-55.376810","3":"536.8893","4":"3","5":"-32.08250","6":"82.16500","7":"0.000000","8":"0.50128313"},{"1":"range_50","2":"73.005236","3":"292.9005","4":"3","5":"-33.48257","6":"84.96515","7":"2.800144","8":"0.12360597"},{"1":"range_100","2":"63.053123","3":"305.5133","4":"3","5":"-33.86788","6":"85.73577","7":"3.570764","8":"0.08408173"},{"1":"range_150","2":"61.047915","3":"316.8963","4":"3","5":"-33.89213","6":"85.78425","7":"3.619247","8":"0.08206796"},{"1":"range_1000","2":"4.586784","3":"314.4862","4":"3","5":"-34.02555","6":"86.05110","7":"3.886100","8":"0.07181700"},{"1":"range_2000","2":"-9.508068","3":"304.9058","4":"3","5":"-34.33380","6":"86.66760","7":"4.502595","8":"0.05276634"},{"1":"range_1500","2":"22.598634","3":"242.6695","4":"3","5":"-34.48323","6":"86.96646","7":"4.801452","8":"0.04544237"},{"1":"range_200","2":"68.011995","3":"266.8147","4":"3","5":"-34.63777","6":"87.27553","7":"5.110529","8":"0.03893550"}],"options":{"columns":{"min":{},"max":[10]},"rows":{"min":[10],"max":[10]},"pages":{}}}
+  </script>
+</div>
+</div>
+</div>
+</section>
+<section id="sequencing-results" class="level3">
+<h3 class="anchored" data-anchor-id="sequencing-results">Sequencing Results</h3>
+<p>After demultiplexing and primer sorting, the sequencing yielded 19,589 reads.</p>
+</section>
+<section id="detected-species" class="level3">
+<h3 class="anchored" data-anchor-id="detected-species">Detected Species</h3>
+<p>We detected a total of 139 taxa. Out of 139, 48 were fungi, 41 ascomycota and 7 basidiomycota. These reads were removed from analysis. The six chordata asvs were also removed from analysis. 31 asvs were from class insecta. 6 insect orders were represented in the data: Coleoptera, Diptera, Hemiptera, Lepidoptera, Psocoptera, and Thysanoptera. Mites from the class Arachnida were also detected, namely <strong><em>Aceria tosichella</em></strong>. We also excluded four other ASVs due to (smth). {cite the paper that remove asvs}</p>
+</section>
+<section id="factors-affecting-visitors" class="level3">
+<h3 class="anchored" data-anchor-id="factors-affecting-visitors">Factors affecting visitors</h3>
+<p>Environment, flower/leaf, morph and genetic variety. All except morph significantly changes insect visitors.<br>
+Pasted image 20250617105105.png</p>
+</section>
+<section id="yield-x-community" class="level3">
+<h3 class="anchored" data-anchor-id="yield-x-community">yield x community</h3>
+<p>NMDS2 is negatively related to yield !!!</p>
+</section>
+</section>
+<section id="discussion" class="level2">
+<h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
+<section id="take-home-message" class="level3">
+<h3 class="anchored" data-anchor-id="take-home-message">Take-home Message</h3>
+<ol type="1">
+<li></li>
+<li><p>We can use eDNA to directly relate yield with insect community (emphasize non-invasive).</p></li>
+<li></li>
+<li><p>Forest area, collection location and genetic variety of plant changes insect community</p></li>
+<li></li>
+</ol>
+</section>
+</section>
+</section>
+<section id="references" class="level1">
+<h1>References</h1>
+<ol type="1">
+<li>(Yoneya et al.&nbsp;2023)</li>
+<li>(Thomsen and Sigsgaard 2019)</li>
+<li>(Newton et al.&nbsp;2023)</li>
+<li>(Allen et al.&nbsp;2021)</li>
+</ol>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
