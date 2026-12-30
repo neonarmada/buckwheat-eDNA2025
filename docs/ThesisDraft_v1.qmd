@@ -6,10 +6,16 @@ author:
   - name: "Shunsuke Utsumi"
     affiliation: "Environmental Earth Science, Hokkaido University"
 format:
+  # pdf:
+  #   toc: true
+  #   colorlinks: true
+  #   papersize: A4
+  #   mainfont: "Times New Roman"
   html:
     df-print: paged
     toc: true
     code-fold: true
+    mainfont: "Calibri"
 knitr: true
 execute:
   keep-md: true
