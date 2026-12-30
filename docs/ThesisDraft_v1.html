@@ -9,7 +9,7 @@
 <meta name="author" content="Neo Narmada">
 <meta name="author" content="Shunsuke Utsumi">
 
-<title>NeoNarmada_MastersThesis_Draftv1</title>
+<title>Landscape-driven shifts in insect and airborne microbial communities and their consequences for reproductive success in self-incompatible buckwheat: an environmental DNA approach</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -28,7 +28,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="ThesisDraft_v1_files/libs/clipboard/clipboard.min.js"></script>
@@ -62,7 +82,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#main-text" id="toc-main-text" class="nav-link active" data-scroll-target="#main-text">Main Text</a>
   <ul class="collapse">
   <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods">Methods</a>
+  <li><a href="#material-and-methods" id="toc-material-and-methods" class="nav-link" data-scroll-target="#material-and-methods">Material and Methods</a>
   <ul class="collapse">
   <li><a href="#study-sites-and-landscape-analysis" id="toc-study-sites-and-landscape-analysis" class="nav-link" data-scroll-target="#study-sites-and-landscape-analysis">Study Sites and Landscape analysis</a></li>
   <li><a href="#insect-community" id="toc-insect-community" class="nav-link" data-scroll-target="#insect-community">Insect Community</a></li>
@@ -75,10 +95,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a>
   <ul class="collapse">
   <li><a href="#landscape-range" id="toc-landscape-range" class="nav-link" data-scroll-target="#landscape-range">Landscape Range</a></li>
-  <li><a href="#sequencing-results" id="toc-sequencing-results" class="nav-link" data-scroll-target="#sequencing-results">Sequencing Results</a></li>
-  <li><a href="#detected-species" id="toc-detected-species" class="nav-link" data-scroll-target="#detected-species">Detected Species</a></li>
-  <li><a href="#factors-affecting-visitors" id="toc-factors-affecting-visitors" class="nav-link" data-scroll-target="#factors-affecting-visitors">Factors affecting visitors</a></li>
-  <li><a href="#yield-x-community" id="toc-yield-x-community" class="nav-link" data-scroll-target="#yield-x-community">yield x community</a></li>
   </ul></li>
   <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a>
   <ul class="collapse">
@@ -93,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">NeoNarmada_MastersThesis_Draftv1</h1>
+<h1 class="title">Landscape-driven shifts in insect and airborne microbial communities and their consequences for reproductive success in self-incompatible buckwheat: an environmental DNA approach</h1>
 </div>
 
 
@@ -145,42 +161,47 @@ ul.task-list li input[type="checkbox"] {
 <!-- - Non-invasive to insect community -->
 <!-- - Non-invasive to crops -->
 <!-- - can be used to detect visitors across time (not only present visitors) -->
+<p>In this study, we utilised recent advancements in terrestrial eDNA metabarcoding techniques to investigate these three questions: (1) how much do the surrounding landscape affect reproductive success of crops in a farm via insect visitors, (2) what other taxonomic groups are influenced by this farm-landscape relationship, and (3) how do different spatial scales influence the relationship between farm and landscape. Using non-invasive eDNA sampling methods, we show whether changes in crop health and reproductive success in different sites can be attributed to insect visitor and airborne microbial communities.</p>
 </section>
-<section id="methods" class="level2">
-<h2 class="anchored" data-anchor-id="methods">Methods</h2>
+<section id="material-and-methods" class="level2">
+<h2 class="anchored" data-anchor-id="material-and-methods">Material and Methods</h2>
 <section id="study-sites-and-landscape-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="study-sites-and-landscape-analysis">Study Sites and Landscape analysis</h3>
-<p>The study was conducted in buckwheat fields in Horokanai, Japan (<strong>add latitude longitude here</strong>). Landscapes surrounding the study sites mainly comprised of deciduous mountainous forests, semi-natural landscape patches and agricultural fields (rice paddies, wheat, buckwheat). For buckwheat, the sowing season starts around (<strong>month</strong>), and harvested at around (<strong>month</strong>).</p>
-<p>We estimated the surrounding natural habitat area using land use subdivision mesh data at a resolution of 100m (MLIT of Japan, 2021) and satellite imaging from HLS Sentinel-2 Multi-spectral Instrument Vegetation Indices Daily Global 30 m V2.0 (Neigh, 2025). In the QGIS 4.4 software (Quantum GIS Development Team, 2021), we measured the area of forest surrounding the estimated coordinates of the survey site at different radii (50m, 100m, 150m, 200m, 500m, 1500m, and 2000). For landsat imaging, soil-adjusted vegetation index (SAVI) and enhanced vegetation index (EVI) values greater than or equal to 0.35, and NDVI values greater than or equal to 0.5 are considered to be forests.</p>
+<p><strong>Note1: use OSM as landuse data <span class="citation" data-cites="gelmi-candussoLeveragingOpenSourceGeographic2024">(<a href="#ref-gelmi-candussoLeveragingOpenSourceGeographic2024" role="doc-biblioref">Gelmi-Candusso et al., 2024</a>)</span></strong><br>
+<strong>Note2: Add landscape heterogeneity to the analysis (edge density) <span class="citation" data-cites="weissTraitfilteredResponsesMammal2026">(<a href="#ref-weissTraitfilteredResponsesMammal2026" role="doc-biblioref">Weiss et al., 2026</a>)</span></strong><br>
+<strong>Note3: maybe need to add pesticide details(?)</strong><br>
+<strong>Note4: Do I need to add justification for what values i considered the baseline for forest(?)</strong></p>
+<p>The study was conducted in buckwheat fields in Horokanai, Japan (44°1’N, 142°9’E). Landscapes surrounding the study sites mainly comprised of deciduous mountainous forests, semi-natural landscape patches and agricultural fields (rice paddies, wheat, buckwheat). The fields we conducted our study in contained one of these four crops: Kitawase buckwheat (<em>Fagopyrum esculentum var. Kitawase</em>), Horominori buckwheat (<em>Fagopyrum esculentum var. Horominori</em>), Kitahonami wheat (<em>Triticum aestivum var. Kitahonami</em>), or corn (<em>Zea mays</em>). For buckwheat sites, the buckwheat sowing season starts in the middle of June, and harvested at the end of August.</p>
+<p>We estimated the surrounding natural habitat area using land use subdivision mesh data at a resolution of 100m <span class="citation" data-cites="mlit-land-use-mesh-dataset">(<a href="#ref-mlit-land-use-mesh-dataset" role="doc-biblioref">MLIT, 2024</a>)</span> and satellite imaging from HLS Sentinel-2 Multi-spectral Instrument Vegetation Indices Daily Global 30 m V2.0 <span class="citation" data-cites="neighHLSSentinel2Multispectral2025">(<a href="#ref-neighHLSSentinel2Multispectral2025" role="doc-biblioref">Neigh, 2025</a>)</span>. In the QGIS 4.4 software <span class="citation" data-cites="nyalldawsonQgisQGIS4402026">(<a href="#ref-nyalldawsonQgisQGIS4402026" role="doc-biblioref"><span class="nocase">Dawson et al.</span>, 2026</a>)</span>, we measured the area of forest surrounding the estimated coordinates of the survey site at different radii (50m, 100m, 150m, 200m, 500m, 1500m, and 2000). For landsat imaging, soil-adjusted vegetation index (SAVI) and enhanced vegetation index (EVI) values greater than or equal to 0.35, and NDVI values greater than or equal to 0.5 are considered to be forests.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="ThesisDraft_v1_files/figs/HorokanaiMap2025_v1.png" class="img-fluid figure-img" width="912"></p>
-<figcaption>Locations of buckwheat sites in 2025.</figcaption>
+<div id="fig-sites-2025" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sites-2025-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="ThesisDraft_v1_files/figs/Map2025_v2.png" class="img-fluid figure-img" width="1368">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sites-2025-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Locations of buckwheat sites in 2025.
+</figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p><strong>Note1: Add specific dates and timelines!</strong><br>
-<strong>Note2: Add landscape heterogeneity to the analysis (edge density)(?)</strong><br>
-<strong>Note3: maybe need to add pesticide details(?)</strong><br>
-<strong>Note4: Do I need to add justification for what values i considered the baseline for forest(?)</strong></p>
 </section>
 <section id="insect-community" class="level3">
 <h3 class="anchored" data-anchor-id="insect-community">Insect Community</h3>
 <section id="flow-edna" class="level4">
 <h4 class="anchored" data-anchor-id="flow-edna">Flow eDNA</h4>
-<p>Insect community surveys were conducted in Horokanai, Hokkaido, after buckwheat flowering, and before seed formation across six sites (SJ, SW, UN, SG, UB, TH; ) in July-August 2024. We selected three thrum and three pin individuals from each site (n=36) for insect sampling. All sampling equipment were sterilised with 1.0% sodium hypochlorite bleach solution. For each individual, we collected flower and leaf visitors separately. To collect flower visitor eDNA, we identified the inflorescences found on the buckwheat plant and sprayed a total of 250ml of RO water from a spray-bottle on the identified inflorescences across the individual, avoiding other parts of the plant. To collect leaf-visitor, we sprayed a total of 250ml of RO water across the leaves and stems of the buckwheat plant. Field-negative controls were created by spraying RO water into a sterilised cup directly, in the field. We collected the sprayed water in a sterilised cup. We used a syringe to filter 100ml of the collected water through a Sterivex filter cartridge, for two replications. We placed a plug at the outlet of the Sterivex filter, and added 2ml NAP buffer (Camacho-Sanchez et al., 2013) solution. The filter inlet was then closed, and cartridges were stored in a cool box before transferred to storage at -20°C. eDNA survey was conducted while wearing nitrile gloves, and was changed in between replications and individuals.</p>
+<p>Insect community surveys were conducted after buckwheat flowering, and before seed formation across six sites (SJ, SW, UN, SG, UB, TH; <a href="#fig-sites-2025" class="quarto-xref">Figure&nbsp;1</a>) in July-August 2024. We selected three thrum and three pin individuals from each site (n=36) for insect sampling. All sampling equipment were sterilised with 1.0% sodium hypochlorite bleach solution. For each individual, we collected flower and leaf visitors separately. To collect flower visitor eDNA, we identified the inflorescences found on the buckwheat plant and sprayed a total of 250ml of RO water from a spray-bottle on the identified inflorescences across the individual, avoiding other parts of the plant. To collect leaf-visitor, we sprayed a total of 250ml of RO water across the leaves and stems of the buckwheat plant. Field-negative controls were created by spraying RO water into a sterilised cup directly, in the field. We collected the sprayed water in a sterilised cup. We used a syringe to filter 100ml of the collected water through a Sterivex filter cartridge, for two replications. We placed a plug at the outlet of the Sterivex filter, and added 2ml NAP buffer solution <span class="citation" data-cites="camacho-sanchezPreservationRNADNA2013">(<a href="#ref-camacho-sanchezPreservationRNADNA2013" role="doc-biblioref">Camacho-Sanchez et al., 2013</a>)</span>. The filter inlet was then closed, and cartridges were stored in a cool box before transferred to storage at -20°C. eDNA survey was conducted while wearing nitrile gloves, and was changed in between replications and individuals.</p>
 </section>
-<section id="traps" class="level4">
-<h4 class="anchored" data-anchor-id="traps">Traps</h4>
-<p>To sample site-wide insect visitors, we set up two flying interception traps at height of 1-2m located within 20m of the eDNA sampling points. The traps consisted of two crossed transparent acrylic panes above a collection chamber filled with water and a drop of detergent. Traps were set up in for two days (~48h) each site. The insects were then collected and then identified down to Order level.</p>
+<section id="insect-traps" class="level4">
+<h4 class="anchored" data-anchor-id="insect-traps">Insect Traps</h4>
+<p>To sample site-wide insect visitors, we set up two flying interception traps at height of 1-2m located within 20m of the eDNA sampling points. The traps consisted of two crossed transparent acrylic panes above a collection chamber filled with water and a drop of detergent. Traps were set up in for two days (~48h) each site. The insects were then collected and then identified down to order level.</p>
 </section>
 </section>
 <section id="airborne-microbial-edna-survey" class="level3">
 <h3 class="anchored" data-anchor-id="airborne-microbial-edna-survey">Airborne Microbial eDNA Survey</h3>
-<p>To sample site-wide airborne microbial community, we conducted airborne eDNA collection across eight sites in July-September 2025. At each site, we collected at three different sampling points, starting at 2m from the farm edge, and at succeeding points 5m apart. The Coriolis Micro air sampler (Bertin Instruments, Montigny le Bretonneux, France) was set up at a height where the air inlet was positioned 20-30cm above the plant height, or where there are no plants, with the tripod fully extended (air inlet at 167cm above the ground). Air was collected in 15mL of MilliQ at a flow rate of 300L/min for 30 minutes at each sampling point, with collection fluid was topped back up to 15ml every 10 minutes. We affixed a sterile gauze was to the air sampler inlet with a rubber band to prevent insect from contaminating the collection fluid. We filtered the collection fluid into a Millex filter (<strong>filter details here</strong>) with a syringe. We placed a plug at the outlet of the Millex filter, and added 2ml NAP buffer (Camacho-Sanchez et al., 2013) solution. The filter inlet was then closed, and filters cartridges were stored in a cool box before transferred to storage at -20°C.</p>
+<p>To sample site-wide airborne microbial community, we conducted airborne eDNA collection across nine sites in July-September 2025. At each site, we collected at three different sampling points, starting at 2m from the farm edge, and at succeeding points 5m apart. The Coriolis Micro air sampler (Bertin Instruments, Montigny le Bretonneux, France) was set up at a height where the air inlet was positioned 20-30cm above the plant height, or where there are no plants, with the tripod fully extended (air inlet at 167cm above the ground). Air was collected in 15mL of MilliQ PCR grade water at a flow rate of 300L/min for 30 minutes at each sampling point, with collection fluid was topped back up to 15ml every 10 minutes. We affixed a sterile gauze was to the air sampler inlet with a rubber band to prevent insect from contaminating the collection fluid. We filtered the collection fluid into a Millex™-GV filter (.22µm PVDF; Merck, Darmstadt, Germany) with a syringe. We placed a plug at the outlet of the Millex filter, and added 2ml NAP buffer solution. The filter inlet was then closed, and filters cartridges were stored in a cool box before transferred to storage at -20°C.</p>
 </section>
 <section id="yield-and-herbivory-rate-counting" class="level3">
 <h3 class="anchored" data-anchor-id="yield-and-herbivory-rate-counting">Yield and Herbivory Rate Counting</h3>
@@ -188,28 +209,35 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="dna-extraction" class="level3">
 <h3 class="anchored" data-anchor-id="dna-extraction">DNA Extraction</h3>
-<p>For each extraction cycle, an extraction blank sample was created by adding 2ml MilliQ in the place of RNALater solution. For flow eDNA samples, the RNALater solution in each Sterivex filter cartridge was removed by vacuum (EZ-Vac Vacuum Manifold) and then washed with 1 ml of MilliQ water twice. DNA was extracted from Sterivex cartridges using the DNeasy® Blood &amp; Tissue Kit (QIAGEN, Hilden, Germany) referring to the method described by Minamoto et al.&nbsp;(2021). For airborne eDNA samples, the filters were extracted from the Millex cartridge by cutting the the cutting the cartridge open with a scalpel heated under a bunsen burner. Extracted filters were placed in a microtube with 400μL PBS buffer and five autoclaved steel balls. The filter was ground in the TissueLyser II (Qiagen) at 30Hz for 4 minutes. 220μL of ProK-AL mixture was added to each sample, and incubated at 56%deg;C for 30 minutes. The supernatant was then purified using the DNeasy® Blood &amp; Tissue Kit (QIAGEN, Hilden, Germany) referring to the method described by Minamoto et al.&nbsp;(2021).</p>
+<p><strong>Note: maybe combine DNA extraction and library prep parts.</strong></p>
+<p>For flow eDNA samples, the RNALater solution in each Sterivex filter cartridge was removed by vacuum (EZ-Vac Vacuum Manifold) and then washed with 1 ml of MilliQ water twice. DNA was extracted from Sterivex cartridges using the DNeasy® Blood &amp; Tissue Kit (QIAGEN, Hilden, Germany) referring to the method described by <span class="citation" data-cites="minamotoIllustratedManualEnvironmental2021">Minamoto et al. (<a href="#ref-minamotoIllustratedManualEnvironmental2021" role="doc-biblioref">2021</a>)</span>. For each extraction cycle, an extraction blank sample was created by adding 2ml MilliQ in the place of RNALater solution.</p>
+<p>For airborne eDNA samples, the filters were extracted from the Millex cartridge by cutting the the cutting the cartridge open with a scalpel heated under a bunsen burner. Extracted filters were placed in a microtube with 400µL PBS buffer and five autoclaved steel balls. The filter was ground in the TissueLyser II (Qiagen) at 30Hz for 4 minutes. Digestion was conducted by adding 220µL of Proteinase K-AL mixture to each sample, and incubating at 56°C for 30 minutes. The supernatant was then purified using the DNeasy® Blood &amp; Tissue Kit (QIAGEN, Hilden, Germany) referring to the same method described above. Extraction blanks were created by inserting a clean Millex filter instead of the sample filter.</p>
 </section>
 <section id="library-preparation-and-sequencing" class="level3">
 <h3 class="anchored" data-anchor-id="library-preparation-and-sequencing">Library Preparation and Sequencing</h3>
 <p><strong>Note: maybe I have to write the sequences of the primers.</strong><br>
-Four negative controls (PCR-negative controls) were used to monitor contamination during the experiments. For the first PCR, 6 μL KAPA HiFi HotStart ReadyMix (KAPA Biosystems, Wilmington, WA, USA), 1.4 μL primer (5 μM of each primer; Forward, mlCOIIntF; Reverse, HCO219837) with adaptor and six random bases, 1.2 μL MilliQ Water, and 2 μL of extracted template DNA. After an initial 2 min denaturation at 95°C, the samples were cycled in the following thermal profile: denaturation at 98°C for 20s, annealing at 52°C for 30s, and extension at 72°C for 30s, with a final extension at 72°C for 5 min (50 cycles). The first PCR product was then purified using AMPure XP beads (PCR product: AMPure XP beads = 1:1.8; Beckman Coulter, Brea, California, USA).</p>
-<p>2nd PCR was performed with 30 μl reaction volume containing 15 μl of 2 × PCR buffer for KOD Fx Neo, 1.7 μl of each primer, 6.0 μl of 2mM dNTPs, 0.6 μl of KOD Fx Neo Polymerase, and 5.0 μl of purified 1st PCR products. After an initial 2 min denaturation at 95°C, the samples were cycled in the following thermal profile: denaturation at 98°C for 10s, annealing at 60°C for 30s, and extension at 68°C for 30s, with a final extension at 68°C for 5 min (20 cycles).</p>
-<p>To prepare for the sequencing of PCR products, 100ng of each second PCR product was pooled together. The pooled library was size-selected using Gel Extraction at 400-600bp. The double-stranded DNA concentration of the library was quantified using a Qubit dsDNA HS assay kit and Qubit fluorometer (Thermo Fisher Scientific, Waltham, MA, USA), and confirmed with KAPA SYBR FAST qPCR kit. The double-stranded DNA concentration of the library was adjusted to 4 nM using Milli-Q water, and the DNA was applied to the MiSeq platform (Illumina, San Diego, CA, USA). Sequencing was performed using a MiSeq Reagent Kit v3 for 600 cycles PE (Illumina, San Diego, CA, USA).</p>
+For flow eDNA samples, PCR was conducted using 6 µL KAPA HiFi HotStart ReadyMix (KAPA Biosystems, Wilmington, WA, USA), 1.4 µL 5µM primer (Forward, mlCOIIntF; Reverse, HCO219837), 1.2 µL MilliQ Water, and 2 µL of extracted template DNA for a final volume of 20°L. After an initial 2 min denaturation step at 95°C, the samples were cycled in the following thermal profile: 50 cycles of denaturation at 98°C for 20s, annealing at 52°C for 30s, and extension at 72°C for 30s followed by a final extension step at 72°C for 5 min. We made eight PCR replicates and pooled them together after amplification for each extraction sample. The combined PCR products were then purified using AMPure XP beads (PCR product : AMPure XP beads = 1:1.8; Beckman Coulter, Brea, California, USA). Four negative controls (PCR-negative controls) were used to monitor contamination during the experiments. Index primer attachment was performed with 30 µl reaction volume containing 15µl of 2 × PCR buffer for KOD Fx Neo, 1.7µl of each primer, 6.0µl of 2mM dNTPs, 0.6µl of KOD Fx Neo Polymerase, and 5.0µl of purified PCR products. After an initial 2 min denaturation step at 94°C, the samples were cycled in the following thermal profile: 20 cycles of denaturation at 98°C for 10s, annealing at 60°C for 30s, and extension at 68°C for 30s, followed by a final extension at 68°C for 5 min. 100ng of each second PCR product was pooled together and size-selected using Gel Extraction at 400-600bp. The double-stranded DNA concentration of the library was quantified using a Qubit fluorometer (Thermo Fisher Scientific, Waltham, MA, USA), and confirmed with the KAPA SYBR FAST qPCR kit (StepOnePlus™ Real-Time PCR System, Thermo Fisher Scientific, Waltham, USA). The double-stranded DNA concentration of the library was adjusted to 4 nM using MilliQ, and the DNA was applied to the MiSeq platform (Illumina, San Diego, CA, USA). Sequencing was performed in-house using a MiSeq Reagent Kit v3 for 600 cycles PE (Illumina, San Diego, CA, USA).</p>
+<p>For the airborne eDNA samples, amplification was conducted using 0.2µL KOD FX Neo, 2.0µL 2mM dNTPs, 5.0µL 2x PCR buffer for KOD FX Neo, 0.2µL forward primer, 0.2µL reverse primer, 1.4µL MilliQ and 1.0 µL extracted template DNA for a total volume of 10µL. Amplification of fungi (ITS KYO1; ITS KYO2), and bacteria (16S 515F; 16S 806R) samples were conducted separately. The fungi samples were cycled in the following conditions: 2min initial denaturation at 94°C followed by 50 cycles of denaturation at 94°C for 15s, annealing at 50°C for 30s, and extension at 68°C for 90s followed by a final extension step at 68°C for 7 min. The bacteria samples were cycled in the following conditions: 2min initial denaturation at 94°C followed by 40 cycles of denaturation at 98°C for 10s, annealing at 50°C for 30s, and extension at 68°C for 30s followed by a final extension step at 68°C for 7min. Four PCR replicates were made and pooled after amplification for each extraction sample. The combined PCR products were then purified using KAPA HyperPure beads (PCR product : beads = 1:0.9; Nippon Gene, Tokyo, Japan). Index primer attachment was performed with 0.32µL KOD FX Neo, 3.2µL dNTPs, 8µL 2x PCR buffer for KOD FX Neo, 1µL Forward index primer, 1µL Reverse index primer, 0.48µ MilliQ and 2µL of purified PCR products. Cycling conditions of index primer attachment, and subsequent library preparation steps are identical to the steps taken in the flow eDNA library preparation. The finished library was sent to Macrogen Japan for sequencing.</p>
 </section>
 <section id="sequence-data-processing-and-statistical-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="sequence-data-processing-and-statistical-analysis">Sequence Data Processing and Statistical Analysis</h3>
-<p>All analyses were performed using the R software. We constructed models at each distance (50m, 100m, 150m, 200m, 500m, 1500m, and 2000) and selected the model which best explains the total insect abundance caught by traps. The model that had the lowest AICc value (1000m) was used in subsequent analyses.</p>
-<p>The raw Miseq data was first converted into the FASTQ file format using the bcl2fastq program provided by Illumina. FASTQ files are then analysed via the DADA2 pipeline (<a href="https://benjjneb.github.io/dada2/" class="uri">https://benjjneb.github.io/dada2/</a>). Sequencing results were processed, and imported into the phyloseq package. Sample data contribution to change insect visitors was measures with the vegan package. All the code for data analysis is available here: <a href="https://github.com/neonarmada/Buckwheat2024_eDNA" class="uri">https://github.com/neonarmada/Buckwheat2024_eDNA</a>.</p>
-<p><strong>Note1: also do the radius model selection for airborne microbes bcs they might be a different area</strong></p>
+<p><strong>Note1: also do the radius model selection for airborne microbes bcs they occur at a different spatial range.</strong></p>
+<p>All analyses were performed using the R software <span class="citation" data-cites="R-software">(<a href="#ref-R-software" role="doc-biblioref">R Core Team, 2025</a>)</span>. We constructed models at each distance (50m, 100m, 150m, 200m, 500m, 1500m, and 2000) and selected the model which best explains the total insect abundance caught by traps. The model that had the lowest AICc value (1000m) was used in subsequent analyses.</p>
+<p>The raw Miseq data was first converted into the FASTQ file format using the bcl2fastq program provided by Illumina. FASTQ files are then analysed via the DADA2 pipeline <span class="citation" data-cites="callahanDADA2HighresolutionSample2016">(<a href="#ref-callahanDADA2HighresolutionSample2016" role="doc-biblioref">Callahan et al., 2016</a>)</span>. Sequencing results were processed, and imported into the phyloseq package. All the code for data analysis is available here: <a href="https://github.com/neonarmada/Buckwheat2024_eDNA" class="uri">https://github.com/neonarmada/Buckwheat2024_eDNA</a>.</p>
 </section>
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">Results</h2>
 <section id="landscape-range" class="level3">
 <h3 class="anchored" data-anchor-id="landscape-range">Landscape Range</h3>
-<p>Using SAVI over land use mesh because higher resolution and more recent data. Using SAVI over other indices because clearer contrast between forest and non-forest compared to NDVI (about the same as EVI)</p>
+<p>Using SAVI over land use mesh because higher resolution and more recent data. Using SAVI over other indices because clearer contrast between forest and non-forest compared to NDVI (about the same as EVI) See <a href="#tbl-landscape-radius" class="quarto-xref">Table&nbsp;1</a>.</p>
 <div class="cell">
+<div id="tbl-landscape-radius" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-landscape-radius-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Results of model selection of which landscape radius around the site best explains the abundance of insects collected in flying-interception traps.
+</figcaption>
+<div aria-describedby="tbl-landscape-radius-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <div data-pagedtable="false">
   <script data-pagedtable-source="" type="application/json">
@@ -218,23 +246,9 @@ Four negative controls (PCR-negative controls) were used to monitor contaminatio
 </div>
 </div>
 </div>
-</section>
-<section id="sequencing-results" class="level3">
-<h3 class="anchored" data-anchor-id="sequencing-results">Sequencing Results</h3>
-<p>After demultiplexing and primer sorting, the sequencing yielded 19,589 reads.</p>
-</section>
-<section id="detected-species" class="level3">
-<h3 class="anchored" data-anchor-id="detected-species">Detected Species</h3>
-<p>We detected a total of 139 taxa. Out of 139, 48 were fungi, 41 ascomycota and 7 basidiomycota. These reads were removed from analysis. The six chordata asvs were also removed from analysis. 31 asvs were from class insecta. 6 insect orders were represented in the data: Coleoptera, Diptera, Hemiptera, Lepidoptera, Psocoptera, and Thysanoptera. Mites from the class Arachnida were also detected, namely <strong><em>Aceria tosichella</em></strong>. We also excluded four other ASVs due to (smth). {cite the paper that remove asvs}</p>
-</section>
-<section id="factors-affecting-visitors" class="level3">
-<h3 class="anchored" data-anchor-id="factors-affecting-visitors">Factors affecting visitors</h3>
-<p>Environment, flower/leaf, morph and genetic variety. All except morph significantly changes insect visitors.<br>
-Pasted image 20250617105105.png</p>
-</section>
-<section id="yield-x-community" class="level3">
-<h3 class="anchored" data-anchor-id="yield-x-community">yield x community</h3>
-<p>NMDS2 is negatively related to yield !!!</p>
+</figure>
+</div>
+</div>
 </section>
 </section>
 <section id="discussion" class="level2">
@@ -253,12 +267,35 @@ Pasted image 20250617105105.png</p>
 </section>
 <section id="references" class="level1">
 <h1>References</h1>
-<ol type="1">
-<li>(Yoneya et al.&nbsp;2023)</li>
-<li>(Thomsen and Sigsgaard 2019)</li>
-<li>(Newton et al.&nbsp;2023)</li>
-<li>(Allen et al.&nbsp;2021)</li>
-</ol>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-callahanDADA2HighresolutionSample2016" class="csl-entry" role="listitem">
+Callahan, B. J., McMurdie, P. J., Rosen, M. J., Han, A. W., Johnson, A. J. A., &amp; Holmes, S. P. (2016). <span>DADA2</span>: <span>High</span>-resolution sample inference from <span>Illumina</span> amplicon data. <em>Nature Methods</em>, <em>13</em>(7), 581–583. <a href="https://doi.org/10.1038/nmeth.3869">https://doi.org/10.1038/nmeth.3869</a>
+</div>
+<div id="ref-camacho-sanchezPreservationRNADNA2013" class="csl-entry" role="listitem">
+Camacho-Sanchez, M., Burraco, P., Gomez-Mestre, I., &amp; Leonard, J. A. (2013). Preservation of <span>RNA</span> and <span>DNA</span> from mammal samples under field conditions. <em>Molecular Ecology Resources</em>, <em>13</em>(4), 663–673. <a href="https://doi.org/10.1111/1755-0998.12108">https://doi.org/10.1111/1755-0998.12108</a>
+</div>
+<div id="ref-nyalldawsonQgisQGIS4402026" class="csl-entry" role="listitem">
+<span class="nocase">Dawson, N., Fischer, J., Kuhn, M., Pasotti, A., Rouzaud, D., Bruy, A., mhugent, Sutton, T., Dobias, M., Pellerin, M., Rouault, E., Olaya, V., Cabieces, J., Blottiere, P., Macho, W., Blazek, R., Bartoletti, L., Sant-anna, H., Sherman, G., … Cloarec, V.</span> (2026). <em>Qgis/<span>QGIS</span>: 4.4.0</em> (Versions final-4_4_0) [Computer software]. Zenodo. <a href="https://doi.org/10.5281/ZENODO.24396589">https://doi.org/10.5281/ZENODO.24396589</a>
+</div>
+<div id="ref-gelmi-candussoLeveragingOpenSourceGeographic2024" class="csl-entry" role="listitem">
+Gelmi-Candusso, T. A., Rodriguez, P., Fidino, M., Rivera, K., Lehrer, E. W., Magle, S., &amp; Fortin, M.-J. (2024). Leveraging <span>Open-Source Geographic Databases</span> to <span>Enhance</span> the <span>Representation</span> of <span>Landscape Heterogeneity</span> in <span>Ecological Models</span>. <em>Ecology and Evolution</em>, <em>14</em>(10), e70402. <a href="https://doi.org/10.1002/ece3.70402">https://doi.org/10.1002/ece3.70402</a>
+</div>
+<div id="ref-minamotoIllustratedManualEnvironmental2021" class="csl-entry" role="listitem">
+Minamoto, T., Miya, M., Sado, T., Seino, S., Doi, H., Kondoh, M., Nakamura, K., Takahara, T., Yamamoto, S., Yamanaka, H., Araki, H., Iwasaki, W., Kasai, A., Masuda, R., &amp; Uchii, K. (2021). An illustrated manual for environmental <span>DNA</span> research: <span>Water</span> sampling guidelines and experimental protocols. <em>Environmental DNA</em>, <em>3</em>(1), 8–13. <a href="https://doi.org/10.1002/edn3.121">https://doi.org/10.1002/edn3.121</a>
+</div>
+<div id="ref-mlit-land-use-mesh-dataset" class="csl-entry" role="listitem">
+MLIT. (2024). <em>Japan Ministry of Land, Infrastructure, Transport and Tourism. Land use subdivision mesh data.</em> [Data set]. <a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-2021.html">https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-2021.html</a>
+</div>
+<div id="ref-neighHLSSentinel2Multispectral2025" class="csl-entry" role="listitem">
+Neigh, C. (2025). <em><span>HLS Sentinel-2 Multi</span>-spectral <span>Instrument Vegetation Indices Daily Global</span> 30m v2.0</em> [Data set]. NASA Land Processes Distributed Active Archive Center. <a href="https://doi.org/10.5067/HLS/HLSS30_VI.002">https://doi.org/10.5067/HLS/HLSS30_VI.002</a>
+</div>
+<div id="ref-R-software" class="csl-entry" role="listitem">
+R Core Team. (2025). <em>R: A language and environment for statistical computing</em> [Manual]. R Foundation for Statistical Computing. <a href="https://www.R-project.org/">https://www.R-project.org/</a>
+</div>
+<div id="ref-weissTraitfilteredResponsesMammal2026" class="csl-entry" role="listitem">
+Weiss, M., Beukes, M., Jansen, M., Bejarano, J. L. A., Ledezma, G. A., &amp; Weterings, M. J. A. (2026). Trait-filtered responses of mammal communities to land use change in a <span>Neotropical</span> dry forest. <em>Ecosphere</em>, <em>17</em>(5), e70650. <a href="https://doi.org/10.1002/ecs2.70650">https://doi.org/10.1002/ecs2.70650</a>
+</div>
+</div>
 </section>
 
 </main>
